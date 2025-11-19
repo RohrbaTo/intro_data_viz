@@ -1,0 +1,17 @@
+﻿publication_id,year_publication,gender_first_author,year_data,country_material,description_material,type_material,description_target,status_target,women_n,women_mean,women_sd,men_n,men_mean,men_sd
+Melkote & Melkote,2010,man,1985,USA,Photographs from magazine (Newsweek),free representation,not specified,none,47,0.42,0.23,117,0.56,0.23
+McKee & Pardun,1999,woman,1988,USA,"Full-, two-page and cover ads in magazines ( Good housekeeping)",free representation,not specified,none,711,0.447,0.24,303,0.407,0.24
+Szillis & Stahlberg,2007,woman,2003,Germany,Photographs university websites,formal representation,professors (high status occupation),high,44,0.59,0.14,147,0.66,0.15
+Konrath & Schwarz,2007,woman,2004,USA,Photographs of elected office holders; official portraits,formal representation,elected politicians,high,83,0.751,0.071,502,0.783,0.059
+Konrath et al.,2012,woman,2005,United States,"headshot photographs of all major political representatives
+from official government",formal representation,elected politicians,high,83,0.7509,0.0712,502,0.7829,0.0585
+Cheek,2016,man,2016,USA,"Photos from general magazines (Newsweek, Time)",free representation,not specified,none,209,0.44,0.21,254,0.48,0.23
+Valmori et al.,2021,woman,2017,Finland,Public facebook profile picture,free representation,political candidates,high,1200,0.638,0.195,1143,0.63,0.183
+Schmerl,2004,woman,1999,Germany,"Photographs from news stories in magazines  (Stern, Der Spiegel)",free representation,not specified,none,88,0.466,0.21,299,0.56,0.26
+Rohrbach (seminar),2025,man,2025,Switzerland,Drawings,free representation,not specified,none,20,0.45,0.17,20,0.51,0.13
+Sempach (1),2025,woman,2025,Switzerland,Biographies form Museum catalogue,formal representation,not specified,none,15,0.578,0.166,11,0.476,0.214
+Sempach (2),2025,woman,2025,Switzerland,Biographies form Museum catalogue,free representation,not specified,none,5,0.282,0.912,9,0.337,0.148
+Carrel,2025,man,2025,Global,LinkedIn profile pictures,free representation,professionals,high,20,0.504,0.3302,20,0.414,0.3811
+Bisig (1),2025,man,2025,AI,AI-Generated images,free representation,not specified,none,20,0.438,0.121,20,0.418,0.144
+Bisig (2),2025,man,2025,AI,AI-Generated selfies,free representation,not specified,none,25,0.396,0.153,15,0.482,0.057
+Alipui,2025,man,2025,AI,AI-Generated images,free representation,not specified,none,20,0.1875,0.302,20,0.2015,0.296
